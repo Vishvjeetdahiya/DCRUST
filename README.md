@@ -16,6 +16,8 @@ Fast attendance, bunk projections, and session records without the Samarth lag.
 [![Open Source](https://img.shields.io/badge/Open%20Source-100%25-brightgreen?style=for-the-badge&logo=github)](https://github.com/Vishvjeetdahiya/DCRUST)
 [![Free Forever](https://img.shields.io/badge/Free-Forever-blue?style=for-the-badge)](https://github.com/Vishvjeetdahiya/DCRUST)
 [![Author](https://img.shields.io/badge/By-Vishvjeet%20Dahiya-FF69B4?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/vishvjeetdahiyaa)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-vishvjeet--dahiya-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/vishvjeet-dahiya-2189bb432)
+[![Discord](https://img.shields.io/badge/Discord-%40pookie__hoon-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1503823400479756360)
 
 <br/>
 
@@ -155,7 +157,5 @@ Double-check your roll number and password (3 failed login attempts trigger a te
 <div align="center">
 
 Maintained by [Vishvjeet Dahiya](https://www.instagram.com/vishvjeetdahiyaa)
-
-[Instagram](https://instagram.com/vishvjeetdahiyaa) &nbsp;&bull;&nbsp; [LinkedIn](https://www.linkedin.com/in/vishvjeet-dahiya-2189bb432) &nbsp;&bull;&nbsp; [Discord (@pookie_hoon)](https://discord.com/users/1503823400479756360) &nbsp;&bull;&nbsp; [GitHub](https://github.com/Vishvjeetdahiya)
 
 </div>
