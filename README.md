@@ -13,7 +13,6 @@ Fast attendance, bunk projections, and session records without the Samarth lag.
 
 [![Live Site](https://img.shields.io/badge/Live%20Site-vishvjeetdahiya.github.io%2FDCRUST-7928CA?style=for-the-badge&logo=githubpages&logoColor=white)](https://vishvjeetdahiya.github.io/DCRUST/)
 [![WhatsApp Group](https://img.shields.io/badge/WhatsApp-Community-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://chat.whatsapp.com/DjYe0ubx4tvLR9yyRR54hJ)
-[![Open Source](https://img.shields.io/badge/Open%20Source-100%25-brightgreen?style=for-the-badge&logo=github)](https://github.com/Vishvjeetdahiya/DCRUST)
 [![Free Forever](https://img.shields.io/badge/Free-Forever-blue?style=for-the-badge)](https://github.com/Vishvjeetdahiya/DCRUST)
 [![Author](https://img.shields.io/badge/By-Vishvjeet%20Dahiya-FF69B4?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/vishvjeetdahiyaa)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-vishvjeet--dahiya-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/vishvjeet-dahiya-2189bb432)
@@ -32,6 +31,7 @@ Fast attendance, bunk projections, and session records without the Samarth lag.
 Samarth takes too many clicks, logs out repeatedly, and forces you to calculate attendance manually.
 
 This tracker gives you what you need immediately:
+
 - Overall and subject-wise attendance percentages at a glance
 - Exact safe bunks left across the semester before dropping below 75%
 - Required classes to attend if your attendance is below 75%
@@ -85,16 +85,16 @@ ZZZzz /,`.-'`'    -.  ;-;;,_
     '---''(_/--'  `-'\_)
 ```
 
-| Feature | Description |
-| :--- | :--- |
+| Feature                          | Description                                                                                                                                                                                                        |
+| :------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Bunk & Attendance Calculator** | Shows exact safe bunks left across the semester when at or above 75%, or classes needed to reach 75% (and alerts if recovery is no longer possible). Approved leaves are excluded from your attendance percentage. |
-| **Instant Live Fetch** | Fetches all your enrolled subjects in parallel so you get your complete attendance in seconds (speed depends on Samarth portal response time). |
-| **Credential Autofill** | Saves your roll number and password locally on your device for 1-tap checking. |
-| **Session History** | Click any subject to view recorded classes with date, time slot, teacher name, and `Present` / `Absent` / `Leave` filter buttons. |
-| **Semester Switcher** | Automatically selects your latest active semester and lets you switch between semesters or view all semesters together. |
-| **Anti-Abuse Protections** | Automatic cooldown after repeated wrong password attempts, rate-limiting, and origin protection. |
-| **Dark & Light Themes** | Switch cleanly between dark and light themes with instant persistence. |
-| **Forgot Password** | Direct button to the official Samarth password reset page. |
+| **Instant Live Fetch**           | Fetches all your enrolled subjects in parallel so you get your complete attendance in seconds (speed depends on Samarth portal response time).                                                                     |
+| **Credential Autofill**          | Saves your roll number and password locally on your device for 1-tap checking.                                                                                                                                     |
+| **Session History**              | Click any subject to view recorded classes with date, time slot, teacher name, and `Present` / `Absent` / `Leave` filter buttons.                                                                                  |
+| **Semester Switcher**            | Automatically selects your latest active semester and lets you switch between semesters or view all semesters together.                                                                                            |
+| **Anti-Abuse Protections**       | Automatic cooldown after repeated wrong password attempts, rate-limiting, and origin protection.                                                                                                                   |
+| **Dark & Light Themes**          | Switch cleanly between dark and light themes with instant persistence.                                                                                                                                             |
+| **Forgot Password**              | Direct button to the official Samarth password reset page.                                                                                                                                                         |
 
 ---
 
@@ -113,8 +113,8 @@ No installation or account setup required — just open the website in any phone
 ## Privacy & Open Source
 
 ```text
-   /\_/\  
-  ( ='.' ) 
+   /\_/\
+  ( ='.' )
   (")_(")
 ```
 
@@ -156,6 +156,6 @@ Double-check your roll number and password (3 failed login attempts trigger a te
 
 <div align="center">
 
-Maintained by [Vishvjeet Dahiya](https://www.instagram.com/vishvjeetdahiyaa)
+Maintained by Vishvjeet Dahiya
 
 </div>
