@@ -1,0 +1,18 @@
+# Local environment & secret files
+.env
+.env.*
+.dev.vars
+*.pem
+*.key
+credentials*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Dependencies & build artifacts
+node_modules/
+.wrangler/
+dist/

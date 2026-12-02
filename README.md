@@ -30,10 +30,47 @@ Fast attendance, bunk projections, and session records without the Samarth lag.
 Samarth takes too many clicks, logs out repeatedly, and forces you to calculate attendance manually.
 
 This tracker gives you what you need immediately:
-- Overall and per-subject attendance percentages
-- Exact safe bunks left before dropping below 75%
-- Required classes to attend if attendance is below 75%
-- Full session records with dates and timestamps
+- Overall and subject-wise attendance percentages at a glance
+- Exact safe bunks left across the semester before dropping below 75%
+- Required classes to attend if your attendance is below 75%
+- Full session history with class dates, time slots, and status filters
+
+---
+
+## Preview
+
+<p align="center">
+  <img src="docs/images/desktop-dark.png" alt="DCRUST Attendance Tracker main dashboard in dark theme showing subject-wise attendance, safe bunks, and overall summary" width="800">
+  <br/>
+  <sub><b>Main Dashboard (Dark Theme)</b> &mdash; Subject-wise attendance, 75% bunk projections, semester selector, and overall summary.</sub>
+</p>
+
+<p align="center">
+  <img src="docs/images/session-history.png" alt="Expanded course view showing safe bunk projection details and session history cards with Present, Absent, and Leave filters" width="800">
+  <br/>
+  <sub><b>Subject Session History</b> &mdash; Click any course to see projection details, teacher info, and filterable class-by-class records.</sub>
+</p>
+
+<p align="center">
+  <img src="docs/images/desktop-light.png" alt="DCRUST Attendance Tracker main dashboard in light theme" width="800">
+  <br/>
+  <sub><b>Light Theme</b> &mdash; Clean daylight mode with instant toggle from the top-right corner.</sub>
+</p>
+
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/images/mobile-dark.png" alt="Mobile view showing compact subject attendance cards" width="290">
+      <br/>
+      <sub><b>Mobile View</b> &mdash; Clean card layout built for phones.</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/images/mobile-history.png" alt="Mobile expanded subject session history with 2-column date cards" width="290">
+      <br/>
+      <sub><b>Mobile Session History</b> &mdash; Tap any subject to inspect past classes.</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -48,13 +85,26 @@ ZZZzz /,`.-'`'    -.  ;-;;,_
 
 | Feature | Description |
 | :--- | :--- |
-| **Bunk & Attendance Calculator** | Real-time safe bunks if above 75%, or classes needed to recover if below 75%. |
-| **Instant Live Fetch** | Direct parallel fetch checks your complete attendance in ~2-3 seconds. |
-| **Credential Autofill** | Saves roll number and password locally in your browser for 1-tap checking. |
-| **Session History** | Click any course to view all sessions with date, time, and Present / Absent / Leave tags. |
-| **Anti-Abuse Protections** | Lockout after repeated failed attempts, IP rate-limiting, origin allowlist, and brute-force defenses. |
-| **Dark & Light Themes** | Clean toggleable dark and light themes with instant persistence. |
+| **Bunk & Attendance Calculator** | Shows exact safe bunks left across the semester when at or above 75%, or classes needed to reach 75% (and alerts if recovery is no longer possible). Approved leaves are excluded from your attendance percentage. |
+| **Instant Live Fetch** | Fetches all your enrolled subjects in parallel so you get your complete attendance in seconds (speed depends on Samarth portal response time). |
+| **Credential Autofill** | Saves your roll number and password locally on your device for 1-tap checking. |
+| **Session History** | Click any subject to view recorded classes with date, time slot, teacher name, and `Present` / `Absent` / `Leave` filter buttons. |
+| **Semester Switcher** | Automatically selects your latest active semester and lets you switch between semesters or view all semesters together. |
+| **Anti-Abuse Protections** | Automatic cooldown after repeated wrong password attempts, rate-limiting, and origin protection. |
+| **Dark & Light Themes** | Switch cleanly between dark and light themes with instant persistence. |
 | **Forgot Password** | Direct button to the official Samarth password reset page. |
+
+---
+
+## Getting Started
+
+No installation or account setup required — just open the website in any phone or desktop browser:
+
+1. Open the **[DCRUST Attendance Tracker](https://vishvjeetdahiya.github.io/DCRUST/)**.
+2. Enter your **Samarth roll number** and **password**, then tap **Check attendance**.
+3. Wait a few seconds while your attendance is fetched from Samarth.
+4. Check your **subject-wise percentages**, **safe bunks**, or **classes needed to attend**, plus your semester summary at the bottom.
+5. Tap any subject row to view past class dates, time slots, and filter by **Present**, **Absent**, or **Leave**.
 
 ---
 
@@ -67,9 +117,38 @@ ZZZzz /,`.-'`'    -.  ;-;;,_
 ```
 
 - **100% Open Source**: Fully transparent, public code on GitHub. Anyone can inspect, verify, or self-host it.
-- **No Data Stored**: No passwords, roll numbers, or personal attendance records are ever saved or stored on any server or database. Credentials remain strictly on your own device in your browser's local storage for 1-tap autofill, and are only processed in-memory ephemerally to fetch your records directly from the portal.
+- **No Data Stored on Any Server**: Your passwords, roll numbers, and attendance records are never saved to any database or disk. Credentials are used only in memory during the fetch to retrieve your records from Samarth (recent attendance responses are briefly held in temporary server memory for up to 10 minutes to speed up repeat refreshes and then expire automatically).
+- **Saved Only on Your Device**: Your roll number, password (for 1-tap autofill), and dark/light theme preference stay strictly inside your own browser's local storage.
 - **Always Free**: No ads, no tracking cookies, and no paywalls. Free for everyone, forever.
-- Clear button wipes your saved credentials and active attendance view instantly.
+- **One-Tap Wipe**: Clicking **clear** at the bottom of the attendance view immediately removes your saved credentials and clears your records from the screen.
+
+---
+
+## FAQ
+
+**Is DCRUST Attendance Tracker free?**  
+Yes, it is completely free with no ads or paid tiers.
+
+**Do I need to install anything?**  
+No. It works directly in your browser on both mobile and desktop.
+
+**Do I need my Samarth login credentials?**  
+Yes, enter the same roll number and password you use on `dcrustm.samarth.edu.in`.
+
+**Are my credentials stored anywhere?**  
+No server or database ever stores your login details. They are only stored locally in your own browser for autofill, and you can delete them anytime by clicking **clear**.
+
+**How are leaves counted?**  
+Approved leaves are kept separate and do not count as absences. Your attendance percentage is calculated only from your Present and Absent classes.
+
+**Can I see how many classes I can safely bunk?**  
+Yes. Subjects at 75% or above show how many classes you can safely bunk across the semester. Subjects below 75% show how many classes you must attend to reach 75% (or let you know if 75% can no longer be reached with the remaining classes).
+
+**Does this replace the official Samarth portal?**  
+No. This is an unofficial tool for DCRUST students that fetches your official Samarth attendance and displays it in a simpler, faster layout.
+
+**What should I do if fetching fails or takes too long?**  
+Double-check your roll number and password (3 failed login attempts trigger a temporary 3-minute cooldown). If Samarth itself is running slow or under maintenance, wait a few moments and try again, or tap **Forgot password** if you need to reset your Samarth password.
 
 ---
 
@@ -78,5 +157,3 @@ ZZZzz /,`.-'`'    -.  ;-;;,_
 Maintained by [Vishvjeet Dahiya](https://www.instagram.com/vishvjeetdahiyaa)
 
 </div>
-
-
